@@ -1,0 +1,213 @@
+{
+  "heading": "G8_Transversal Line And Parallel Lines",
+  "topics": [
+    {
+      "heading": "Transversal Line And Parallel Lines",
+      "questions": [
+   
+  {
+    "questionNo": 1,
+    "question": [
+      "Identify the angle corresponding to ∠BCG:<br> <img width = '25%' src = './assests/images/question/21.png'><br>∠ ______"
+    ],
+    "input": [""],
+    "answer": ["ABE"]
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Name the alternate angle to ∠CBF:<br> <img width = '25%' src = './assests/images/question/22.png'><br>∠ ______"
+    ],
+    "input": [""],
+    "answer": ["BCG"]
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Write the co-interior angle to ∠BCH:<br> <img width = '25%' src = './assests/images/question/23.png'><br>∠ ______"
+    ],
+    "input": [""],
+    "answer": ["CBF"]
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Write the vertically opposite angle to ∠ABE:<br> <img width = '25%' src = './assests/images/question/24.png'><br>∠ ______"
+    ],
+    "input": [""],
+    "answer": ["CBF"]
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "In a diagram, two lines are cut by a transversal. Angle a and angle b are in the same relative position at each intersection.<br><br>What is the relationship between angle a and angle b?"
+    ],
+    "options": [
+      "Corresponding angles",
+      "Alternate interior angles",
+      "Co-interior angles",
+      "Alternate exterior angles",
+      "Co-exterior angles"
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/25.png"
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Two lines are intersected by a transversal. Angle a and angle b lie between the two lines but on opposite sides of the transversal.<br><br>What type of angles are a and b?"
+    ],
+    "options": [
+      "Corresponding angles",
+      "Alternate interior angles",
+      "Co-interior angles",
+      "Alternate exterior angles",
+      "Co-exterior angles"
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/26.png"
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "A transversal cuts across two lines. Angle a and angle b are outside the two lines and on opposite sides of the transversal.<br><br>What is the correct name for this pair?"
+    ],
+    "options": [
+      "Corresponding angles",
+      "Alternate interior angles",
+      "Co-interior angles",
+      "Alternate exterior angles",
+      "Co-exterior angles"
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/27.png"
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Two lines are cut by a transversal. Angle a and angle b are inside the two lines and on the same side of the transversal.<br><br>What is their relationship?"
+    ],
+    "options": [
+      "Corresponding angles",
+      "Alternate interior angles",
+      "Co-interior angles",
+      "Alternate exterior angles",
+      "Co-exterior angles"
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/28.png"
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "A transversal intersects two lines. Angle a and angle b are outside the two lines and on the same side of the transversal.<br><br>What type of angles are these?"
+    ],
+    "options": [
+      "Corresponding angles",
+      "Alternate interior angles",
+      "Co-interior angles",
+      "Alternate exterior angles",
+      "Co-exterior angles"
+    ],
+    "answer": 4,
+    "image": "./assests/images/question/29.png"
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "In the diagram, two parallel lines are cut by a transversal.<br>Work out the values of the pronumerals.<br><img width = '25%' src = './assests/images/question/30.png'><br>a = ______°<br>b = ______°"
+    ],
+    "input": ["",""],
+    "answer": ["115","65"]
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Determine the measures of the marked angles.<br><img width = '25%' src = './assests/images/question/31.png'><br>a = ______°<br>b = ______°<br>c = ______°"
+    ],
+    "input": ["","",""],
+    "answer": ["125","55","125"]
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Two parallel lines are intersected by a transversal.<br>Calculate the values of the pronumerals.<br><img width = '25%' src = './assests/images/question/32.png'><br>a = ______°<br>b = ______°"
+    ],
+    "input": ["",""],
+    "answer": ["95","95"]
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "Two pairs of parallel lines are cut by transversals. One angle is 75°.<br>Work out the values of the marked angles.<br><img width = '25%' src = './assests/images/question/33.png'><br>a = ______°<br>b = ______°"
+    ],
+    "input": ["",""],
+    "answer": ["105","75"]
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Parallel lines are intersected by transversals. One angle is 115° and another is 65°.<br><img width = '25%' src = './assests/images/question/34.png'><br>Find the values of the pronumerals.<br><br>a = ______°<br>b = ______°"
+    ],
+    "input": ["",""],
+    "answer": ["65","115"]
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Parallel lines are cut by a transversal. Two angles are given as 35° and 20°.<br><img width = '25%' src = './assests/images/question/35.png'><br>Work out the values of the marked angles.<br><br>a = ______°<br>b = ______°"
+    ],
+    "input": ["",""],
+    "answer": ["20","35"]
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "In the diagram, a transversal cuts lines AB and CD, forming angles of 71° and 69°.<br><br>Which statement correctly describes whether AB and CD are parallel, with a valid reason?"
+    ],
+    "options": [
+      "AB and CD are parallel because the alternate interior angles are equal",
+      "AB and CD are parallel because the alternate interior angles add up to 180°",
+      "AB and CD are not parallel because the alternate interior angles are not equal",
+      "AB and CD are not parallel because the alternate interior angles do not add up to 180°"
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/37.png"
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "In the diagram, a transversal intersects lines AB and CD.<br><br>Which statement correctly determines whether AB and CD are parallel, with a valid reason?"
+    ],
+    "options": [
+      "AB and CD are parallel because the co-interior angles are equal",
+      "AB and CD are parallel because the co-interior angles add up to 180°",
+      "AB and CD are not parallel because the co-interior angles are not equal",
+      "AB and CD are not parallel because the co-interior angles do not add up to 180°"
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/36.png"
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "In the diagram, a transversal cuts lines AB and CD.<br><br>Which statement correctly describes whether AB and CD are parallel, with a valid reason?"
+    ],
+    "options": [
+      "AB and CD are parallel because the corresponding angles are equal",
+      "AB and CD are parallel because the corresponding angles add up to 180°",
+      "AB and CD are not parallel because the corresponding angles are not equal",
+      "AB and CD are not parallel because the corresponding angles do not add up to 180°"
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/38.png"
+  }
+
+
+
+]
+
+
+    }
+  ]
+}
